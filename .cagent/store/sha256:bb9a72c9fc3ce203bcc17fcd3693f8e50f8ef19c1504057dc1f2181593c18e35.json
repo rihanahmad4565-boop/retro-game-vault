@@ -1,0 +1,13 @@
+{
+  "digest": "sha256:bb9a72c9fc3ce203bcc17fcd3693f8e50f8ef19c1504057dc1f2181593c18e35",
+  "reference": "docker/gordon:v4",
+  "size": 15872,
+  "stored_at": "2026-02-24T16:17:12.358342+05:30",
+  "annotations": {
+    "io.docker.cagent.version": "v1.19.2",
+    "org.opencontainers.image.authors": "Docker, Inc.",
+    "org.opencontainers.image.created": "2026-02-19T18:55:51Z",
+    "org.opencontainers.image.description": "OCI artifact containing gordon.yaml",
+    "org.opencontainers.image.licenses": "commercial"
+  }
+}

@@ -1,0 +1,22 @@
+# Pagani Zonda R Scrollytelling Showcase
+
+- [x] Project Initialization <!-- id: 0 -->
+    - [x] Create Next.js app <!-- id: 1 -->
+    - [x] Install dependencies (`framer-motion`, `clsx`, `tailwind-merge`) <!-- id: 2 -->
+- [x] Configuration <!-- id: 3 -->
+    - [x] Setup `app/layout.tsx` (Fonts: Orbitron, Rajdhani) <!-- id: 4 -->
+    - [x] Setup `app/globals.css` (Tailwind v4 theme & colors) <!-- id: 5 -->
+- [x] content & Data <!-- id: 6 -->
+    - [x] Create `data/carData.ts` <!-- id: 7 -->
+- [x] Components Implementation <!-- id: 8 -->
+    - [x] Create `components/Navbar.tsx` <!-- id: 9 -->
+    - [x] Create `components/ZondaScrollCanvas.tsx` <!-- id: 10 -->
+    - [x] Create `components/ZondaExperience.tsx` <!-- id: 11 -->
+- [x] Page Assembly <!-- id: 12 -->
+    - [x] Update `app/page.tsx` <!-- id: 13 -->
+- [x] Verification <!-- id: 14 -->
+    - [x] Generate placeholder images for testing <!-- id: 15 -->
+    - [x] Verify build and functionality <!-- id: 16 -->
+- [x] Deployment <!-- id: 17 -->
+    - [x] Configure `next.config.ts` for static export <!-- id: 18 -->
+    - [x] Create deployment script/instructions <!-- id: 19 -->
